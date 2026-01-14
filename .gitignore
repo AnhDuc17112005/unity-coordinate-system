@@ -1,0 +1,25 @@
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+
+# User-specific files
+*.user
+*.userprefs
+*.csproj
+*.sln
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Rider / VS
+.idea/
+.vscode/
+.vs/
+
+# Crash reports
+sysinfo.txt
